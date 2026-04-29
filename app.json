@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "TradeCollectors",
+    "slug": "tradecollectors",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tradecollectors.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "TradeCollectors uses your camera to scan trading cards.",
+        "NSPhotoLibraryUsageDescription": "TradeCollectors accesses your photos to upload card images."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0F"
+      },
+      "package": "com.tradecollectors.app",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Allow TradeCollectors to access your camera to scan cards." }],
+      ["expo-image-picker", { "photosPermission": "Allow TradeCollectors to access your photos." }]
+    ]
+  }
+}
