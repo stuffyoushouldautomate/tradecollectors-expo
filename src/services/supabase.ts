@@ -3,8 +3,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createClient } from '@supabase/supabase-js';
 
 // These should be in a .env file in production
-const supabaseUrl = 'https://jekpvqacecqnflweqmre.supabase.co';
-const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Impla3B2cWFjZWNxbmZsd2VxbXJlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDYzMzg1NzksImV4cCI6MjA2MTkxNDU3OX0.zxx7dD1Q-3EQXUMnxnCF8dkJ2WMy1svJ2ERUOGfB5dg';
+const supabaseUrl = 'https://djigxtapyhjrxbheblez.supabase.co';
+const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRqaWd4dGFweWhqcnhiaGVibGV6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ5OTY1ODgsImV4cCI6MjA5MDU3MjU4OH0.W_x5JMxG7_d6YtDcylrc4SkYKfrx-gUIYA1Eu0VtdHo';
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
   auth: {
